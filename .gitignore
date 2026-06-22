@@ -1,7 +1,7 @@
 *.exe
 *.o
 *.obj
-game
-out/
+/game
+/out
 Result/
-*:Zone.Identifier
+*Zone.Identifier
