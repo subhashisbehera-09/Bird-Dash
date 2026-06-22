@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.obj
+game
+out/
+Result/
+*:Zone.Identifier
