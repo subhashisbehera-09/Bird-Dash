@@ -32,11 +32,7 @@ Game::Game(RenderWindow& window)
     high_score_text.setFillColor(sf::Color::Yellow);
     high_score_text.setPosition(380, 13);
 
-	reg_no.setFont(font);
-	reg_no.setCharacterSize(20);
-	reg_no.setFillColor(sf::Color::	Blue);
-	reg_no.setPosition(15,700);
-	reg_no.setString("Reg no:2341002126");
+
 
 	flap_buffer.loadFromFile("assets/flap.wav");
     flap_sound.setBuffer(flap_buffer);
@@ -238,7 +234,7 @@ if (!is_enter_pressed)
 {
     win.draw(difficulty_text);
 }
-win.draw(reg_no);
+
     if (!run_game)
 	{
 		win.draw(restart_text);

@@ -26,6 +26,4 @@ Requires SFML. Compile with:
 g++ main.cpp game.cpp bird.cpp pipe.cpp -o game -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
 ```
 
-## Credits
 
-- **Reg No:** 2341002126

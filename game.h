@@ -49,5 +49,4 @@ private:
     Text high_score_text;
     Difficulty difficulty;
     Text difficulty_text;
-    Text reg_no;
 };
